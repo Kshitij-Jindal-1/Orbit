@@ -20,5 +20,7 @@ Read these first:
 - `docs/DECISIONS.md` — stack and the choices that are already settled
 - `docs/TV_DRIVERS.md` — per-family protocol notes, with sources checked on 2026-12-17
 - `docs/COMPETITORS.md` — what already covers a TV, a PC, or both, and the sentence none of them ship
+- `logs/MIGRATION.md` — how this tree landed in the GitHub repository
+- `logs/PUSH.md` — the retest that ran before the push
 
 Prototype 0 is local-only. There is no account, no cloud model, and no billing in this phase.
