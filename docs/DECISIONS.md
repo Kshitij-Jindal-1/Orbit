@@ -135,6 +135,14 @@ Choice. `app_catalog.json` may contain a row only after a conformance run on a n
 
 Consequences. "Open Netflix" fails honestly until someone tests it on a specific TV.
 
+## D12. Prototype 0 starts with Android TV only
+
+Context. On 2026-12-17 you said to go for Android TV first in prototype 0.
+
+Choice. The real driver in this slice is `androidtv_remote`. LG, Samsung, and Fire TV are not built. The in-process set stands in for a television. Volume-set is emulated with `KEYCODE_VOLUME_UP` and `KEYCODE_VOLUME_DOWN`, because `remotemessage.proto` in androidtvremote2 0.3.3 has no absolute volume field on the client. YouTube's link is verified only against that fake. Netflix is stored unverified and is not sent.
+
+Consequences. Acceptance criteria that need a second protocol family (B1 on two families, B2 across two real drivers, B4) are not claimed. B7 is not claimed. The bench is Python because this machine has JDK 21 and no Android SDK, and the slice had to run its tests here. The Kotlin phone app remains the product shape in D1 and is the next build once this behavior is accepted.
+
 ## D11. GitHub repo timing
 
 Context. You asked for a new repository on your GitHub after a tested prototype. The brief says not to implement until you approve the plan.

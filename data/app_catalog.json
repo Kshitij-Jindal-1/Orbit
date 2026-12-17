@@ -1,0 +1,18 @@
+{
+  "youtube": {
+    "androidtv": {
+      "app_link": "https://www.youtube.com",
+      "verified": true,
+      "tested_on": "Orbit in-process Android TV",
+      "tested_on_date": "2026-12-17",
+      "note": "The fake set opens this URL. A real television has not been tested."
+    }
+  },
+  "netflix": {
+    "androidtv": {
+      "app_link": "https://www.netflix.com",
+      "verified": false,
+      "note": "Not sent until a named set opens it."
+    }
+  }
+}

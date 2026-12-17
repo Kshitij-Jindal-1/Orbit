@@ -1,6 +1,6 @@
 # Prototype 0 plan
 
-Status: waiting for review. No application code until you reply "approved".
+Status: Android TV slice is in progress. On 2026-12-17 the real driver for prototype 0 was set to Android TV. The second family is deferred. The runnable bench is `python3 -m orbit.bench`.
 
 Checked against `PROJECT_BRIEF.md` sections 8, 9, 13, and 14 on 2026-12-17. Section 0 of the brief is still blank, so the second real driver is a decision rule, not a locked choice. See the questions at the bottom.
 

@@ -1,0 +1,10 @@
+[
+  {
+    "signal": "_androidtvremote2._tcp",
+    "platform": "ANDROID_TV",
+    "driver": "androidtv_remote",
+    "confidence": 0.86,
+    "observed": true,
+    "reason": "The in-process fake announces this service. No physical TV has been scanned."
+  }
+]

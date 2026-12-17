@@ -2,7 +2,16 @@
 
 An Android app that controls a TV, a PC, and the phone itself from one place on the home Wi-Fi. The user does not name the TV brand. The phone discovers the set, fingerprints it, and picks a driver.
 
-This repository currently holds the prototype-0 plan and the protocol research. Application code has not started. The kickoff in `PROJECT_BRIEF.md` says to wait for an explicit "approved" before implementation.
+Prototype 0, so far, is an Android TV bench. You type a command, a rules router turns it into one canonical tool, and a driver sends it to a fake Google TV. Pairing uses the on-screen code. A real television has not been used. Samsung, LG, and Fire TV are not in this build.
+
+```bash
+python3 -m unittest tests.test_androidtv
+python3 -m orbit.bench
+```
+
+The bench listens on `127.0.0.1:8741`.
+
+The plan and the protocol research are still the source of truth for what comes next.
 
 Read these first:
 
