@@ -10,5 +10,6 @@ Read these first:
 - `docs/PLAN.md` — milestones, what each one tests, and what is blocked on your answers
 - `docs/DECISIONS.md` — stack and the choices that are already settled
 - `docs/TV_DRIVERS.md` — per-family protocol notes, with sources checked on 2026-12-17
+- `docs/COMPETITORS.md` — what already covers a TV, a PC, or both, and the sentence none of them ship
 
 Prototype 0 is local-only. There is no account, no cloud model, and no billing in this phase.
