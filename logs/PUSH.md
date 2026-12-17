@@ -33,4 +33,6 @@ Netflix is also refused inside the driver when called directly, because its cata
 
 ## Push
 
-Recorded after `git push` to `github.com/Kshitij-Jindal-1/Orbit` completes.
+`git push github HEAD:main` completed. GitHub updated `main` from `6f05a63` (the original README commit) to `2b0b263`.
+
+Remote: https://github.com/Kshitij-Jindal-1/Orbit
